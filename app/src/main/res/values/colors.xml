@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- High-visibility brand palette. All foreground colors meet WCAG AA on their paired surface. -->
+
+    <!-- Brand red — used for SOS / emergency / critical -->
+    <color name="brand_red">#C81E1E</color>
+    <color name="brand_red_dark">#7A0F0F</color>
+    <color name="brand_red_light">#FFE5E2</color>
+
+    <!-- Trust teal — used for "safe", volunteer, ok states -->
+    <color name="brand_teal">#0F766E</color>
+    <color name="brand_teal_dark">#064E47</color>
+    <color name="brand_teal_light">#D1FAF5</color>
+
+    <!-- Neutrals -->
+    <color name="neutral_50">#FAFAF9</color>
+    <color name="neutral_100">#F5F5F4</color>
+    <color name="neutral_200">#E7E5E4</color>
+    <color name="neutral_500">#78716C</color>
+    <color name="neutral_700">#44403C</color>
+    <color name="neutral_900">#1C1917</color>
+    <color name="neutral_950">#0C0A09</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Status bar -->
+    <color name="status_bar_light">#FAFAF9</color>
+    <color name="status_bar_dark">#0C0A09</color>
+</resources>

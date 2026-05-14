@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Suraksha-Setu</string>
+    <string name="app_tagline">Your hyper-local circle of trust</string>
+
+    <!-- Onboarding -->
+    <string name="welcome_title">Welcome to Suraksha-Setu</string>
+    <string name="welcome_body">A neighbour-powered safety net. When you raise an alarm, every nearby Verified Volunteer is notified within seconds.</string>
+    <string name="enter_name">What should we call you?</string>
+    <string name="continue_action">Continue</string>
+    <string name="role_user">I want help nearby</string>
+    <string name="role_volunteer">I will help others nearby</string>
+
+    <!-- Home -->
+    <string name="big_sos">SOS</string>
+    <string name="press_and_hold">Press &amp; hold to raise alarm</string>
+    <string name="tap_for_alarm">Or shake your phone hard 3 times</string>
+    <string name="protection_active">Protection active</string>
+    <string name="protection_paused">Protection paused</string>
+    <string name="enable_protection">Enable background protection</string>
+    <string name="circle_count">%1$d / 5 in your circle</string>
+
+    <!-- Circle -->
+    <string name="circle_title">Safe-Circle</string>
+    <string name="circle_subtitle">Add up to 5 people who will be alerted instantly.</string>
+    <string name="add_contact">Add contact</string>
+    <string name="contact_name">Name</string>
+    <string name="contact_phone">Phone</string>
+    <string name="contact_relation">Relation (optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+
+    <!-- Volunteer -->
+    <string name="volunteer_title">Volunteer Mode</string>
+    <string name="volunteer_subtitle">Get pinged when someone within 500 m raises an alarm.</string>
+    <string name="volunteer_register">Register as Verified Responder</string>
+    <string name="volunteer_active">You are a Verified Responder</string>
+    <string name="nearby_alerts">Nearby alerts</string>
+    <string name="no_alerts">No active alerts in your area. Stay safe.</string>
+
+    <!-- Alert -->
+    <string name="alert_active_title">ALARM RAISED</string>
+    <string name="alert_active_subtitle">Notifying your circle and nearby volunteers…</string>
+    <string name="recording_audio">Recording 30 s of audio</string>
+    <string name="location_sharing">Sharing GPS coordinates</string>
+    <string name="cancel_alert">I\'m safe — cancel alarm</string>
+    <string name="cancel_countdown">Auto-sending in %1$d s</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="permissions">Permissions</string>
+    <string name="grant_permissions">Grant permissions</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_protection">Background protection</string>
+    <string name="notif_channel_alerts">Emergency alerts</string>
+    <string name="notif_channel_volunteer">Volunteer pings</string>
+    <string name="notif_protection_title">Suraksha-Setu is watching out for you</string>
+    <string name="notif_protection_text">Shake your phone hard 3 times to raise an alarm.</string>
+    <string name="notif_alert_received">%1$s needs help nearby (%2$s)</string>
+    <string name="notif_alert_received_body">Tap to see location and respond.</string>
+</resources>
